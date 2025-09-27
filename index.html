@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>website_cv_htmlcss</title>
+    <link rel="stylesheet" href="./style.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="cv-container container py-5">
+      <!-- {/* Header */} -->
+      <div class="row header-section align-items-center mb-5 g-5">
+        <div class="col-md-3 text-center">
+          <img
+            src="./avatar.png"
+            alt="avatar"
+            class="profile-img img-fluid rounded"
+          />
+        </div>
+        <div class="col-md-9">
+          <h2 class="name">NGUYỄN THẾ QUANG</h2>
+          <ul class="contact-info list-unstyled">
+            <li>📅 27/01/2004</li>
+            <li>📞 0764-526-367</li>
+            <li>📧 thequang012004@gmail.com</li>
+            <li>📍 Trường Đại học Khoa học Huế, 77 Nguyễn Huệ - Huế</li>
+          </ul>
+          <p class="intro">
+            “Tôi là một sinh viên năm 4, thuộc chuyên ngành công nghệ phần mềm.”
+          </p>
+        </div>
+      </div>
+
+      <!-- {/* Experience */} -->
+      <div class="section mb-5">
+        <h4 class="section-title">Kinh Nghiệm Thực Tập</h4>
+        <div class="experience-item mb-3">
+          <p class="time">🕒 05 - 08 / 2023 : Ứng dụng Chatbot-Summary (1 người)</p>
+          <div class="exp-grid" id="expGrid">
+            <div class="label">Công ty:</div>
+            <div class="value">Brycen Vietnam</div>
+
+            <div class="label">Vị trí:</div>
+            <div class="value">Thực tập sinh</div>
+
+            <div class="label">Mô tả:</div>
+            <div class="value">
+              Đây là ứng dụng Chatbot - Summary, cho phép trò chuyện với chatbot và
+              tóm tắt văn bản được đưa vào, được xây dựng bằng Flutter. Ứng dụng này
+              được tạo ra trong thời gian tôi thực tập tại công ty Brycen Vietnam
+              (05 - 08 / 2023), với quy mô 1 người (một mình). Link Github: 
+              <a
+                href="https://github.com/thequang-ntq/Chatbot-Summary-ntq"
+                target="_blank"
+                rel="noreferrer"
+              >
+                https://github.com/thequang-ntq/Chatbot-Summary-ntq
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-item">
+          <p class="time">🕒 08 - 12 / 2024 : Ứng dụng vietnam-history (nhóm 3 người)</p>
+          <div class="exp-grid">
+            <div class="label">Công ty:</div>
+            <div class="value">Không</div>
+
+            <div class="label">Vị trí:</div>
+            <div class="value">Cộng tác viên</div>
+
+            <div class="label">Mô tả:</div>
+            <div class="value">
+              Đây là ứng dụng về lịch sử Việt Nam, cho phép xem thông tin về những sự
+              kiện, giai thoại, bảo tàng lịch sử Việt Nam, được xây dựng bằng Flutter.
+              Ứng dụng này được phát triển trong thời gian học kỳ 1 - năm 3 của tôi
+              trong nhóm 3 người. Link Gitlab: 
+              <a
+                href="https://gitlab.com/os-group/vietnam-history"
+                target="_blank"
+                rel="noreferrer"
+              >
+                https://gitlab.com/os-group/vietnam-history
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- {/* Education */} -->
+      <div class="section mb-5">
+        <h4 class="section-title">Trình Độ Học Vấn</h4>
+          <p class="time">🕒 2022-2025</p>
+          <div class="edu-flex">
+            <p class="col-md-6">
+              Đại Học Khoa học Huế <br />
+              Năm 4 chuyên ngành Công nghệ phần mềm <br />
+              GPA 3.78/4.00
+            </p>
+            <ul class="col-md-6">
+              <li>Giải khuyến khích không chuyên - Olympic tin học sinh viên Việt Nam 2022</li>
+              <li>Nghiên cứu khoa học sinh viên 2024: Triển khai thử nghiệm môi trường lưu trữ và tính toán phân tán với Hadoop với Docker</li>
+            </ul>
+          </div>
+      </div>
+
+      <!-- {/* Skills */} -->
+      <div class="section">
+        <h4 class="section-title">Kỹ Năng</h4>
+        <div class="row">
+          <div class="col-md-4">
+            <p>Dart</p>
+            <div class="skill-bar"><div class="level" style="width: 20%"></div></div>
+            <p>JavaScript</p>
+            <div class="skill-bar"><div class="level" style="width:10%"></div></div>
+          </div>
+          <div class="col-md-4">
+            <p>Java</p>
+            <div class="skill-bar"><div class="level" style="width:10%"></div></div>
+            <p>MySQL</p>
+            <div class="skill-bar"><div class="level" style="width:10%"></div></div>
+          </div>
+          <div class="col-md-4">
+            <p>C++</p>
+            <div class="skill-bar"><div class="level" style="width:10%"></div></div>
+            <p>HTML / CSS</p>
+            <div class="skill-bar"><div class="level" style="width:10%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
